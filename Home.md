@@ -1,6 +1,6 @@
 ##  はじめに  ##
 
-[Bash Reference Manual](http://www.gnu.org/software/bash/manual/bash.html)を端から端まで読もう。
+[Bash Reference Manual](http://www.gnu.org/software/bash/manual/bash.html)をよく読もう。
 「コマンドを呼び出せるだけ」とはとても言えないほどに（謎な）機能がたくさんある。
 
 ##  基本事項 ##
