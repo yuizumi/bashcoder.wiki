@@ -3,8 +3,6 @@
 [refm]: http://www.gnu.org/software/bash/manual/bash.html
 
 
-##  基本事項 ##
-
 * コマンド展開は `$(...)`。ネストもできる。
 * 算術式は `$((...))`。
     - 整数は 64 ビット符号つき。環境依存かも（AtCoder での挙動は確認済み）。
