@@ -55,7 +55,7 @@
 
 入力は基本的に `read` で読み込むことになるが、bash はとても遅いので、量が少し増えただけで時間内に処理できなくなる場合がある。そんなときは、外部コマンドをうまく利用して bash での処理量を減らす。
 
-たとえば、[この解答例][abc001-d-slow]（[ABC001 の D 問題][abc001-d-task]）では、入力の整形に `sed` を用い、さらに `sort` の後に `uniq` を挟むことで、関数 `merge` に渡されるテキストの量を抑えている。
+**例：** [この解答例][abc001-d-slow]（[ABC001 の D 問題][abc001-d-task]）では、入力の整形に `sed` を用い、さらに `sort` の後に `uniq` を挟むことで、関数 `merge` に渡されるテキストの量を抑えている。
 
 [abc001-d-task]: http://abc001.contest.atcoder.jp/tasks/abc001_4
 [abc001-d-slow]: http://abc001.contest.atcoder.jp/submissions/458082
